@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TokenHOI uses a learned interaction codebook to reconstruct 3D humans and objects from monocular videos, including challenging occluded interactions.">
+  <meta name="theme-color" content="#faf9f6">
+  <title>TokenHOI | AAAI 2027</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header wrap">
+    <a class="wordmark" href="./" aria-label="TokenHOI home"><span class="mark" aria-hidden="true"></span>TokenHOI</a>
+    <a class="header-link" href="https://github.com/ZhiPengYU28/TokenHOI">GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" aria-labelledby="project-title">
+      <div class="project-info">
+        <p class="eyebrow">AAAI 2027</p>
+        <h1 id="project-title">TokenHOI<span class="paper-title">Leveraging a Codebook Prior for Monocular Human-Object Interaction Reconstruction</span></h1>
+        <p class="authors">Zhipeng Yu <span aria-hidden="true">·</span> Yuzhou Zheng <span aria-hidden="true">·</span> Yangang Wang<sup aria-label="corresponding author">*</sup></p>
+        <p class="affiliation">School of Automation, Southeast University</p>
+        <p class="location">Nanjing, China</p>
+
+        <p class="intro">Recovering 3D human-object interactions from monocular videos with learned interaction priors.</p>
+        <div class="actions">
+          <a class="button" href="https://github.com/ZhiPengYU28/TokenHOI">GitHub repository <span aria-hidden="true">↗</span></a>
+          <span class="release-status"><span class="status-dot" aria-hidden="true"></span>Code coming soon</span>
+        </div>
+      </div>
+
+      <figure class="teaser">
+        <div class="figure-frame">
+          <img src="assets/images/fig01_teaser.jpg" width="2709" height="2588" fetchpriority="high" alt="Three input video frames of a person interacting with a laptop, followed by front and back views of 3D human-object reconstructions from TokenHOI and CARI4D.">
+        </div>
+        <figcaption>From monocular video to 4D human-object reconstruction, including interactions with heavy occlusion.</figcaption>
+      </figure>
+    </section>
+
+    <section class="overview" aria-labelledby="overview-title">
+      <h2 id="overview-title">Interaction priors meet visual evidence.</h2>
+      <div>
+        <p>TokenHOI learns a discrete codebook that captures relationships between human poses, object interaction attributes, and relative object configurations. These priors complement visual observations for object localization, while vision-language reasoning helps select object orientations. Joint optimization then refines the human-object reconstruction.</p>
+        <p class="release-note">Code and usage instructions will be added in a future update.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span>TokenHOI · Southeast University</span>
+    <a href="mailto:yangangwang@seu.edu.cn">* Corresponding author: Yangang Wang</a>
+  </footer>
+</body>
+</html>
